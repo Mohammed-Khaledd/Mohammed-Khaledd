@@ -79,11 +79,17 @@
 - **tshark / Wireshark** network hunting cheat sheet for C2 and exfiltration
 - **Python tool** that extracts a TCP stream from a PCAP and decodes XOR-encoded C2 traffic
 
-### SOC Detection & Investigation Lab — Elastic Stack
-- Deployed and configured **Elastic SIEM** to monitor and analyze security events
-- Ingested logs from multiple sources and built detections for suspicious activity
-- Performed alert triage and event correlation, mapping attacker behavior to **MITRE ATT&CK**
+### 🛡️ [SOC Home Lab — Wazuh + Sysmon](https://github.com/Mohammed-Khaledd/soc-home-lab-wazuh)
+- Built a VirtualBox lab (Kali + Windows 11) with **Wazuh SIEM** and **Sysmon**
+- Detected and investigated an **SMB brute force** (475 failed logons, Event ID 4625) and an **attacker tool drop** (Sysmon Event ID 11)
 
+### 🔐 [Elastic SIEM — SMB Brute Force Detection](https://github.com/Mohammed-Khaledd/elastic-siem-bruteforce-detection)
+- AMIT SOC Diploma final project: recon → SMB brute force from Kali → **229 alerts** in **Elastic Security**
+- Detection and mitigation strategy for credential-access attacks
+
+### 🦠 [Agent Tesla — Malware Traffic Analysis](https://github.com/Mohammed-Khaledd/agent-tesla-pcap-analysis)
+- Reconstructed a full infostealer infection from a PCAP with **Wireshark** and **Suricata**
+- Infection timeline, IOCs, **SMTP credential exfiltration** and ATT&CK mapping
 
 ---
 
