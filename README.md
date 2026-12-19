@@ -72,7 +72,12 @@
 
 ---
 
-## 📂 Featured Project
+## 📂 Featured Projects
+
+### 🎯 [Threat Hunting Playbook](https://github.com/Mohammed-Khaledd/threat-hunting-playbook)
+- Hypothesis-driven hunting queries in **Splunk SPL** and **Elastic KQL/EQL**, mapped to **MITRE ATT&CK**
+- **tshark / Wireshark** network hunting cheat sheet for C2 and exfiltration
+- **Python tool** that extracts a TCP stream from a PCAP and decodes XOR-encoded C2 traffic
 
 ### SOC Detection & Investigation Lab — Elastic Stack
 - Deployed and configured **Elastic SIEM** to monitor and analyze security events
